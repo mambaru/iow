@@ -1,6 +1,6 @@
 cmake_minimum_required(VERSION 3.10)
 
-project(iow VERSION "0.9.11")
+project(iow VERSION "0.9.12")
 
 include(cmake/ci.cmake)
 
